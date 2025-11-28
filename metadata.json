@@ -1,0 +1,5 @@
+{
+  "name": "StreamSaver & Analyst",
+  "description": "A comprehensive social media video analyzer and metadata extractor. Analyze YouTube, Facebook, and Instagram links to get summaries, hashtags, and engagement metrics using Gemini AI.",
+  "requestFramePermissions": []
+}
